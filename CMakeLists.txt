@@ -2,6 +2,10 @@ cmake_minimum_required(VERSION 3.20)
 
 project(litebrowser CXX)
 
+# Generate a CTestTestfile.cmake in the build root so ctest and the CMake Tools
+# Test Explorer discover tests registered in subdirectories (e.g. litehtml).
+enable_testing()
+
 find_package(PkgConfig REQUIRED)
 
 if (NOT CMAKE_BUILD_TYPE AND NOT CMAKE_CONFIGURATION_TYPES)

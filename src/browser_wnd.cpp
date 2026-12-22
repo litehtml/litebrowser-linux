@@ -12,13 +12,16 @@ struct
     {"litehtml GitHub",                  "https://github.com/litehtml/litehtml"                     },
     {"litehtml Web Site",                "http://www.litehtml.com/"                                 },
     {"CSS Box Sizing",                   "https://www.w3.org/TR/css-sizing-3/"                      },
+    {"MDN Web Docs",                     "https://developer.mozilla.org/en-US/"                     },
     {"std::vector",                      "https://en.cppreference.com/w/cpp/container/vector"       },
     {"Harvard University (Modern Wiki)", "https://en.wikipedia.org/wiki/Harvard_University"         },
-    {"Tordex",                           "http://www.tordex.com/"                                   },
-    {"True Launch Bar",                  "http://www.truelaunchbar.com/"                            },
     {"Obama (Wiki)",                     "https://en.wikipedia.org/wiki/Barack_Obama?useskin=vector"},
     {"Elizabeth II (Wiki)",              "https://en.wikipedia.org/wiki/Elizabeth_II?useskin=vector"},
-    {"BinaryTides",                      "https://www.binarytides.com/"                             },
+    {"Linuxiac",                         "https://linuxiac.com/"                                    },
+    {"OSnews",                           "https://www.osnews.com/"                                  },
+    {"Phoronix",                         "https://www.phoronix.com/"                                },
+    {"PC World",                         "https://www.pcworld.com/"                                 },
+    {"CNET",                             "https://www.cnet.com/"                                    },
 };
 
 static inline void mk_button(Gtk::Button& btn, const std::string& label_text, const std::string& icon_name)
